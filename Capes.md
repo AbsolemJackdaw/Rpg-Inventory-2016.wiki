@@ -15,4 +15,4 @@ You can also just dye white capes in a color of your choice.
 ![](http://i.imgur.com/CEySTDm.png)
 
 ## Rendered on the player  
-Check out the fancy 3D rendering here ! 
+Check out the fancy 3D rendering [here](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Rendering)! 
