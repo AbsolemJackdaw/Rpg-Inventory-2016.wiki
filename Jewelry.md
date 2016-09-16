@@ -30,4 +30,9 @@ Every piece of Jewelry has it's own tooltip, explaining in short what it does.
     * Extra experience on kill  
     * Dispell negative potion effects  
     * Boost mining speed
-    * Damage Reduction
+    * Damage Reduction  
+
+
+## Rendering on the player
+Check out the fancy 3D rendering [here](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Rendering)! 
+
