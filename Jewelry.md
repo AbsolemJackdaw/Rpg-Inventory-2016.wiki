@@ -32,6 +32,9 @@ Every piece of Jewelry has it's own tooltip, explaining in short what it does.
     * Boost mining speed
     * Damage Reduction  
 
+## Easy Placement
+You can right click your crafted items to place them in the correct slot of your inventory ! no need to open the inventory and lose precious time !  
+
 
 ## Rendering on the player
 Check out the fancy 3D rendering [here](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Rendering)! 
