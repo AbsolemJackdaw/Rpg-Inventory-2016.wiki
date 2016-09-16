@@ -1,4 +1,5 @@
 [HOME](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Home)
+* [Inventory](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/The-Inventory)  
 * [Jewelry Recipes and Info](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Jewelry)  
 * [Cape Recipes and Info](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Capes)   
 * [Downloads](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Downloads)  
