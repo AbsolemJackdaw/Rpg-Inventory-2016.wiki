@@ -8,8 +8,8 @@ Rpg Inventory also has some addons, based around classes like Rogues, Archers, M
 
 
 * The Inventory  
-* The Crafting Recipes  
-* Some Jewelry Info  
+* Jewelry Recipes and Info 
+* Cape Recipes and Info
 * Download  
 
 ## Check out the addons !   
