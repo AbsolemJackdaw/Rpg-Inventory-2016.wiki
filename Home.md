@@ -1,4 +1,4 @@
-![](http://i.imgur.com/Go2uYHh.png)
+![](http://i.imgur.com/ZeMPe02.png)
 
 # Rpg Inventory
 
