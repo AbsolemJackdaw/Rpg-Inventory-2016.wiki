@@ -7,9 +7,9 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
-1.10.2 [Download](http://adf.ly/1dzAEg) version 2
-
+1.10.2[Download](http://adf.ly/1e01bM) version 3
 
 ## Older Downloads
 
+1.10.2 [Download](http://adf.ly/1dzAEg) version 2
 1.7 [Download](http://adf.ly/1PtUTk)
