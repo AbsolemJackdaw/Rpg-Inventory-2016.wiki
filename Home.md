@@ -14,3 +14,20 @@ Rpg Inventory also has some addons, based around classes like Rogues, Archers, M
 
 ## Check out the addons !   
 [Berserker, Mage and Archer](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)  
+
+
+
+
+
+
+## ModPacks and distributions.
+You are allowed to use this mod in your modpack of you meet the following contraints :  
+* You do not make money from your modpack download link that contains my mod
+* If you do make money from that download, do not include my mod directly in your pack, but redirect your users to this wiki or download page.
+* Include visible credits to the mod author, inlcuding a link to this wiki, on your site or in your pack.
+* I do not give support for outdated versions of my mod. In any way.  
+
+For everything else :  
+* Do not distribute my mod under your name, or without the given adf.ly link from the download.
+
+* Altogether, please do not be inconsiderate.
