@@ -7,9 +7,11 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
-1.10.2[Download](http://adf.ly/1e01bM) version 3
+1.10.2 Full Version (all addons included) [Download](http://adf.ly/1eJrN0)  
+1.10.2 [Download](http://adf.ly/1eJrUb) version 4
 
-## Older Downloads
+## Older Downloads  
 
-1.10.2 [Download](http://adf.ly/1dzAEg) version 2
-1.7 [Download](http://adf.ly/1PtUTk)
+1.10.2[Download](http://adf.ly/1e01bM) version 3  
+1.10.2 [Download](http://adf.ly/1dzAEg) version 2  
+1.7 [Download](http://adf.ly/1PtUTk)  
