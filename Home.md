@@ -13,7 +13,9 @@ Rpg Inventory also has some addons, based around classes like Rogues, Archers, M
 * [Download](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki/Downloads)  
 
 ## Check out the addons !   
-[Berserker, Mage and Archer](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)  
+
+[BMA : Berserker, Mage and Archer](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)  
+[UmbraLux : Necromancer and Paladin](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki)  
 
 
 
