@@ -7,11 +7,12 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
-1.10.2 [Download](http://adf.ly/1eJrN0) version 4 and all addons included  
-1.10.2 [Download](http://adf.ly/1eJrUb) version 4
+1.10.2 [Download]() versio 5 _(requires [SubLib](https://github.com/ArtixAllMighty/SubLib/wiki))_
 
 ## Older Downloads  
 
-1.10.2[Download](http://adf.ly/1e01bM) version 3  
+1.10.2 [Download](http://adf.ly/1eJrN0) version 4 _and all addons included_  
+1.10.2 [Download](http://adf.ly/1eJrUb) version 4  
+1.10.2 [Download](http://adf.ly/1e01bM) version 3  
 1.10.2 [Download](http://adf.ly/1dzAEg) version 2  
 1.7 [Download](http://adf.ly/1PtUTk)  
