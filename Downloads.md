@@ -7,7 +7,7 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
-1.10.2 [Download]() versio 5 _(requires [SubLib](https://github.com/ArtixAllMighty/SubLib/wiki))_
+1.10.2 [Download](http://adf.ly/1eQd4S) version 5 _(requires [SubLib](https://github.com/ArtixAllMighty/SubLib/wiki))_
 
 ## Older Downloads  
 
