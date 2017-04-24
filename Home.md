@@ -16,6 +16,7 @@ Rpg Inventory also has some addons, based around classes like Rogues, Archers, M
 
 [BMA : Berserker, Mage and Archer](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)  
 [UmbraLux : Necromancer and Paladin](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki)  
+[BeastMaster](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki)  
 
 
 
@@ -30,6 +31,6 @@ You are allowed to use this mod in your modpack of you meet the following contra
 * I do not give support for outdated versions of my mod. In any way.  
 
 For everything else :  
-* Do not distribute my mod under your name, or without the given adf.ly link from the download.
+* Do not distribute my mod under your name, or without the given curse link from the download.
 
 * Altogether, please do not be inconsiderate.
