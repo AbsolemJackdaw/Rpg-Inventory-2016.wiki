@@ -3,9 +3,11 @@
 Every Item (apart from rings) are rendered on the player, in 3D !
 Not some boring flat texture like regular armor.
 
+__/!\ since 5.2.0.0 the aspect of capes has changed to conform to the EULA of Minecraft. Instead of imitating the capes of vanilla minecraft, I have made my own model and changed them into cloaks
+
 ## Jewels : Gloves and Necklace
-![](http://i.imgur.com/CltfaHj.png)
+![](https://i.imgur.com/T0Eyfgs.png)
 
 ## Capes  
 _capes take on the texture of the wool from the current texture pack used_  
-![](http://i.imgur.com/oadTrz0.png) ![](http://i.imgur.com/7RfmEbY.png)
+![](https://i.imgur.com/QgnIt9Z.png) ![](https://i.imgur.com/OIeQ9AP.png) ![](https://i.imgur.com/JWzNxXP.png)
